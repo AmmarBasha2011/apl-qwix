@@ -9,21 +9,9 @@ Python كامل. كل عنصر يشير إلى كائن Python حقيقي في �
 import re
 
 QWIX_FUNCS = {
-    "قويكس_كونتريب_اوق_اوق_رول": "qwix.contrib.awq.AwqRule",
-    "قويكس_كونتريب_اوق_اوق_كاليبراتيون_بروفيدير": "qwix.contrib.awq.AwqCalibrationProvider",
-    "قويكس_كونتريب_اوق_اوق_كاليبراتيون_بروفيدير_جلب_إحصاءات_سوفيكس": "qwix.contrib.awq.AwqCalibrationProvider.get_stats_suffix",
-    "قويكس_كونتريب_اوق_اوق_كاليبراتيون_بروفيدير_جلب_رول_نوع": "qwix.contrib.awq.AwqCalibrationProvider.get_rule_type",
-    "قويكس_كونتريب_اوق_اوق_كاليبراتيون_بروفيدير_كومبوت_إحصاءات": "qwix.contrib.awq.AwqCalibrationProvider.compute_stats",
-    "قويكس_كونتريب_اوق_اوق_ينفيرينك_بروفيدير": "qwix.contrib.awq.AwqInferenceProvider",
-    "قويكس_كونتريب_اوق_اوق_ينفيرينك_بروفيدير_جلب_ينتيرسيبت_طبّق": "qwix.contrib.awq.AwqInferenceProvider.get_intercept_map",
-    "قويكس_كونتريب_اوق_اوق_ينفيرينك_بروفيدير_دوت_جينيرال": "qwix.contrib.awq.AwqInferenceProvider.dot_general",
-    "قويكس_كونتريب_اوق_اوق_ينفيرينك_بروفيدير_ينسوم": "qwix.contrib.awq.AwqInferenceProvider.einsum",
-    "قويكس_كونتريب_اوق_كوانتيز_بارامس": "qwix.contrib.awq.quantize_params",
     "قويكس_كونتريب_اوق_كور_سيرتش_وبتيمال_سكاليس": "qwix.contrib.awq_core.search_optimal_scales",
     "قويكس_كونتريب_اوق_كور_كوانتيز_ويغت": "qwix.contrib.awq_core.quantize_weight",
     "قويكس_كونتريب_اوق_كور_كومبوت_اكت_سكال": "qwix.contrib.awq_core.compute_act_scale",
-    "قويكس_كونتريب_اوق_ويث_اوق_سكال": "qwix.contrib.awq.WithAwqScale",
-    "قويكس_كونتريب_اوق_ويث_اوق_سكال_ريبلاك": "qwix.contrib.awq.WithAwqScale.replace",
     "قويكس_كونتريب_باديد_بتق_إنشاء_كوانتيزيد_بارام": "qwix.contrib.padded_ptq.create_quantized_param",
     "قويكس_كونتريب_باديد_بتق_باديد_Q_اري": "qwix.contrib.padded_ptq.PaddedQArray",
     "قويكس_كونتريب_باديد_بتق_باديد_Q_اري_ريبلاك": "qwix.contrib.padded_ptq.PaddedQArray.replace",
@@ -195,7 +183,7 @@ QWIX_CONSTS = {
     "قويكس_كونتريب_كيرنيلس_هادامارد_كيرنيل_افتراضي_VMEM_LIMIT_BYTES": "qwix.contrib.kernels.hadamard.kernel.DEFAULT_VMEM_LIMIT_BYTES",
 }
 
-IMPORT_MODULES = ['qwix', 'qwix.contrib.awq', 'qwix.contrib.awq_core', 'qwix.contrib.calibration', 'qwix.contrib.gptq', 'qwix.contrib.gptq_core', 'qwix.contrib.hadamard_rot', 'qwix.contrib.kernels.fused_fp8_matmul.dlhs_kernel', 'qwix.contrib.kernels.fused_fp8_matmul.drhs_kernel', 'qwix.contrib.kernels.fused_fp8_matmul.forward_kernel', 'qwix.contrib.kernels.fused_fp8_matmul.op', 'qwix.contrib.kernels.fused_fp8_matmul.reference', 'qwix.contrib.kernels.fused_fp8_matmul.test_utils', 'qwix.contrib.kernels.fused_hadamard_quantize', 'qwix.contrib.kernels.fused_hadamard_quantized_matmul', 'qwix.contrib.kernels.hadamard.kernel', 'qwix.contrib.kernels.hadamard.op', 'qwix.contrib.kernels.hadamard.reference', 'qwix.contrib.kernels.lhs_fused_quantized_matmul', 'qwix.contrib.kernels.quantized_matmul', 'qwix.contrib.padded_ptq', 'qwix.contrib.qep', 'qwix.contrib.qep_core', 'qwix.contrib.smooth_quant']
+IMPORT_MODULES = ["qwix", "qwix.contrib.awq_core", "qwix.contrib.calibration", "qwix.contrib.gptq", "qwix.contrib.gptq_core", "qwix.contrib.hadamard_rot", "qwix.contrib.kernels.fused_fp8_matmul.dlhs_kernel", "qwix.contrib.kernels.fused_fp8_matmul.drhs_kernel", "qwix.contrib.kernels.fused_fp8_matmul.forward_kernel", "qwix.contrib.kernels.fused_fp8_matmul.op", "qwix.contrib.kernels.fused_fp8_matmul.reference", "qwix.contrib.kernels.fused_fp8_matmul.test_utils", "qwix.contrib.kernels.fused_hadamard_quantize", "qwix.contrib.kernels.fused_hadamard_quantized_matmul", "qwix.contrib.kernels.hadamard.kernel", "qwix.contrib.kernels.hadamard.op", "qwix.contrib.kernels.hadamard.reference", "qwix.contrib.kernels.lhs_fused_quantized_matmul", "qwix.contrib.kernels.quantized_matmul", "qwix.contrib.padded_ptq", "qwix.contrib.qep", "qwix.contrib.qep_core", "qwix.contrib.smooth_quant"]
 IMPORT_CHECK = r"(?<![\w.])(?:qwix)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
