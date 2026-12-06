@@ -24,25 +24,13 @@ pip install qwix
 
 ## الكلمات اللي بتضيفها
 
-**181 عنصراً عربياً** (الدوال: 165، الثوابت: 16).
+**169 عنصراً عربياً** (الدوال: 153، الثوابت: 16).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
-| `قويكس_كونتريب_اوق_اوق_رول` | `qwix.contrib.awq.AwqRule` | دالة |
-| `قويكس_كونتريب_اوق_اوق_كاليبراتيون_بروفيدير` | `qwix.contrib.awq.AwqCalibrationProvider` | دالة |
-| `قويكس_كونتريب_اوق_اوق_كاليبراتيون_بروفيدير_جلب_إحصاءات_سوفيكس` | `qwix.contrib.awq.AwqCalibrationProvider.get_stats_suffix` | دالة |
-| `قويكس_كونتريب_اوق_اوق_كاليبراتيون_بروفيدير_جلب_رول_نوع` | `qwix.contrib.awq.AwqCalibrationProvider.get_rule_type` | دالة |
-| `قويكس_كونتريب_اوق_اوق_كاليبراتيون_بروفيدير_كومبوت_إحصاءات` | `qwix.contrib.awq.AwqCalibrationProvider.compute_stats` | دالة |
-| `قويكس_كونتريب_اوق_اوق_ينفيرينك_بروفيدير` | `qwix.contrib.awq.AwqInferenceProvider` | دالة |
-| `قويكس_كونتريب_اوق_اوق_ينفيرينك_بروفيدير_جلب_ينتيرسيبت_طبّق` | `qwix.contrib.awq.AwqInferenceProvider.get_intercept_map` | دالة |
-| `قويكس_كونتريب_اوق_اوق_ينفيرينك_بروفيدير_دوت_جينيرال` | `qwix.contrib.awq.AwqInferenceProvider.dot_general` | دالة |
-| `قويكس_كونتريب_اوق_اوق_ينفيرينك_بروفيدير_ينسوم` | `qwix.contrib.awq.AwqInferenceProvider.einsum` | دالة |
-| `قويكس_كونتريب_اوق_كوانتيز_بارامس` | `qwix.contrib.awq.quantize_params` | دالة |
 | `قويكس_كونتريب_اوق_كور_سيرتش_وبتيمال_سكاليس` | `qwix.contrib.awq_core.search_optimal_scales` | دالة |
 | `قويكس_كونتريب_اوق_كور_كوانتيز_ويغت` | `qwix.contrib.awq_core.quantize_weight` | دالة |
 | `قويكس_كونتريب_اوق_كور_كومبوت_اكت_سكال` | `qwix.contrib.awq_core.compute_act_scale` | دالة |
-| `قويكس_كونتريب_اوق_ويث_اوق_سكال` | `qwix.contrib.awq.WithAwqScale` | دالة |
-| `قويكس_كونتريب_اوق_ويث_اوق_سكال_ريبلاك` | `qwix.contrib.awq.WithAwqScale.replace` | دالة |
 | `قويكس_كونتريب_باديد_بتق_إنشاء_كوانتيزيد_بارام` | `qwix.contrib.padded_ptq.create_quantized_param` | دالة |
 | `قويكس_كونتريب_باديد_بتق_باديد_Q_اري` | `qwix.contrib.padded_ptq.PaddedQArray` | دالة |
 | `قويكس_كونتريب_باديد_بتق_باديد_Q_اري_ريبلاك` | `qwix.contrib.padded_ptq.PaddedQArray.replace` | دالة |
