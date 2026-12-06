@@ -1,0 +1,80 @@
+{
+ "dropped_for_unresolvable_path": [
+  {
+   "name": "قويكس_كونتريب_اوق_اوق_رول",
+   "path": "qwix.contrib.awq.AwqRule"
+  },
+  {
+   "name": "قويكس_كونتريب_اوق_اوق_كاليبراتيون_بروفيدير",
+   "path": "qwix.contrib.awq.AwqCalibrationProvider"
+  },
+  {
+   "name": "قويكس_كونتريب_اوق_اوق_كاليبراتيون_بروفيدير_جلب_إحصاءات_سوفيكس",
+   "path": "qwix.contrib.awq.AwqCalibrationProvider.get_stats_suffix"
+  },
+  {
+   "name": "قويكس_كونتريب_اوق_اوق_كاليبراتيون_بروفيدير_جلب_رول_نوع",
+   "path": "qwix.contrib.awq.AwqCalibrationProvider.get_rule_type"
+  },
+  {
+   "name": "قويكس_كونتريب_اوق_اوق_كاليبراتيون_بروفيدير_كومبوت_إحصاءات",
+   "path": "qwix.contrib.awq.AwqCalibrationProvider.compute_stats"
+  },
+  {
+   "name": "قويكس_كونتريب_اوق_اوق_ينفيرينك_بروفيدير",
+   "path": "qwix.contrib.awq.AwqInferenceProvider"
+  },
+  {
+   "name": "قويكس_كونتريب_اوق_اوق_ينفيرينك_بروفيدير_جلب_ينتيرسيبت_طبّق",
+   "path": "qwix.contrib.awq.AwqInferenceProvider.get_intercept_map"
+  },
+  {
+   "name": "قويكس_كونتريب_اوق_اوق_ينفيرينك_بروفيدير_دوت_جينيرال",
+   "path": "qwix.contrib.awq.AwqInferenceProvider.dot_general"
+  },
+  {
+   "name": "قويكس_كونتريب_اوق_اوق_ينفيرينك_بروفيدير_ينسوم",
+   "path": "qwix.contrib.awq.AwqInferenceProvider.einsum"
+  },
+  {
+   "name": "قويكس_كونتريب_اوق_كوانتيز_بارامس",
+   "path": "qwix.contrib.awq.quantize_params"
+  },
+  {
+   "name": "قويكس_كونتريب_اوق_ويث_اوق_سكال",
+   "path": "qwix.contrib.awq.WithAwqScale"
+  },
+  {
+   "name": "قويكس_كونتريب_اوق_ويث_اوق_سكال_ريبلاك",
+   "path": "qwix.contrib.awq.WithAwqScale.replace"
+  }
+ ],
+ "words_after": 169,
+ "funcs": 153,
+ "consts": 16,
+ "import_modules": [
+  "qwix",
+  "qwix.contrib.awq_core",
+  "qwix.contrib.calibration",
+  "qwix.contrib.gptq",
+  "qwix.contrib.gptq_core",
+  "qwix.contrib.hadamard_rot",
+  "qwix.contrib.kernels.fused_fp8_matmul.dlhs_kernel",
+  "qwix.contrib.kernels.fused_fp8_matmul.drhs_kernel",
+  "qwix.contrib.kernels.fused_fp8_matmul.forward_kernel",
+  "qwix.contrib.kernels.fused_fp8_matmul.op",
+  "qwix.contrib.kernels.fused_fp8_matmul.reference",
+  "qwix.contrib.kernels.fused_fp8_matmul.test_utils",
+  "qwix.contrib.kernels.fused_hadamard_quantize",
+  "qwix.contrib.kernels.fused_hadamard_quantized_matmul",
+  "qwix.contrib.kernels.hadamard.kernel",
+  "qwix.contrib.kernels.hadamard.op",
+  "qwix.contrib.kernels.hadamard.reference",
+  "qwix.contrib.kernels.lhs_fused_quantized_matmul",
+  "qwix.contrib.kernels.quantized_matmul",
+  "qwix.contrib.padded_ptq",
+  "qwix.contrib.qep",
+  "qwix.contrib.qep_core",
+  "qwix.contrib.smooth_quant"
+ ]
+}
